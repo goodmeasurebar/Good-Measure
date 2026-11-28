@@ -34,6 +34,13 @@
 @media(max-width:380px){.brand-gallery-grid{columns:1}}
 @media(prefers-reduced-motion:reduce){.brand-gallery-photo img{transition:none}}
 </style>
+<style>
+.hero{background:linear-gradient(135deg,var(--cream) 0%,#fffaf6 58%,var(--cream-deep) 100%)}
+.hero .hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,5rem)}
+.hero-portrait{width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:16px;background:#eee9e4}
+.hero-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+@media(max-width:900px){.hero .hero-inner{grid-template-columns:1fr;gap:2rem;text-align:center}.hero-portrait{max-width:540px;margin-inline:auto;order:1}.hero-content{order:2;margin-inline:auto}.hero-intro{margin-inline:auto}.hero-actions{justify-content:center}}
+</style>
 </head>
 <body>
 
@@ -64,8 +71,8 @@
   <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap hero-inner">
-      <div class="hero-badge reveal">
-        <img class="badge-frame" src="assets/logo-720.png" alt="Good Measure — Bartending Service" width="720" height="720" />
+      <div class="hero-portrait reveal">
+        <img src="hero.jpg" alt="Good Measure mobile bar with its wooden countertop and styled setup" width="992" height="1488" fetchpriority="high" />
       </div>
       <div class="hero-content">
         <span class="eyebrow hero-kicker reveal">Colorado Springs · Private Events</span>
