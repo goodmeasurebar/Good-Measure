@@ -23,6 +23,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=11" />
+<style>
+.brand-gallery{padding:clamp(48px,8vw,100px) 0;background:#f8f3ee}
+.brand-gallery-grid{columns:3;column-gap:16px}
+.brand-gallery-photo{display:block;break-inside:avoid;margin:0 0 16px;border-radius:14px;overflow:hidden;background:#eee6df}
+.brand-gallery-photo img{display:block;width:100%;height:auto;transition:transform .25s ease}
+.brand-gallery-photo:hover img{transform:scale(1.025)}
+.brand-gallery-photo:focus-visible{outline:3px solid #8d364b;outline-offset:3px}
+@media(max-width:760px){.brand-gallery-grid{columns:2;column-gap:10px}.brand-gallery-photo{margin-bottom:10px;border-radius:10px}}
+@media(max-width:380px){.brand-gallery-grid{columns:1}}
+@media(prefers-reduced-motion:reduce){.brand-gallery-photo img{transition:none}}
+</style>
 </head>
 <body>
 
@@ -34,7 +45,7 @@
     <nav class="main-nav">
       <div class="nav-links">
         <a href="#services">Services</a>
-        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
         <a href="#packages">Packages</a>
         <a href="#social">Social</a>
         <a href="#faq">FAQ</a>
@@ -62,7 +73,7 @@
         <p class="hero-intro reveal">Private bartending and craft cocktails for intimate gatherings, showers, celebrations, and small parties. Featuring our signature mobile bar, delivered to your event.</p>
         <div class="hero-actions reveal">
           <a href="#inquiry" class="btn btn-primary">Check Your Date</a>
-          <a href="#menu" class="btn btn-ghost">Explore the Menu</a>
+          <a href="#gallery" class="btn btn-ghost">Explore the Gallery</a>
         </div>
         <span class="credential-badge reveal">Colorado Seller-Server Responsible Vendor Certified</span>
       </div>
@@ -147,66 +158,27 @@
     </div>
   </section>
 
-  <!-- ============ MENU ============ -->
-  <section id="menu" class="menu-editorial">
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="brand-gallery">
     <div class="wrap">
-      <div class="menu-card reveal">
-        <div class="section-head">
-          <span class="eyebrow">Sample Menu</span>
-          <h2>A taste of what's behind the bar.</h2>
-          <p>A signature drink menu is available, or tell us any drink you love and we'll make it — you bring the spirits, we bring the rest.</p>
-        </div>
-        <div class="menu-columns">
-          <div class="menu-col">
-            <h3 class="menu-col-head">Signature Cocktails</h3>
-            <div class="menu-list">
-              <div class="menu-item">
-                <span class="menu-item-name">Heat of the Moment <span class="na-tag">NA optional</span></span>
-                <span></span>
-                <p class="menu-item-notes">triple sec, tequila, jalapeño limeade, muddled jalapeños, lime juice, tajín rim.</p>
-              </div>
-              <div class="menu-item">
-                <span class="menu-item-name">Midnight Rain <span class="na-tag">NA optional</span></span>
-                <span></span>
-                <p class="menu-item-notes">prosecco, berry purée, simple syrup, soda water, basil leaves.</p>
-              </div>
-              <div class="menu-item">
-                <span class="menu-item-name">Bee Breeze <span class="na-tag">NA optional</span></span>
-                <span></span>
-                <p class="menu-item-notes">vodka, cranberry juice, pineapple juice, honey, pineapple wedge.</p>
-              </div>
-              <div class="menu-item">
-                <span class="menu-item-name">Sour Hour</span>
-                <span></span>
-                <p class="menu-item-notes">bourbon or rye whiskey, simple syrup, lemon juice, angostura bitters, egg white, orange peel.</p>
-              </div>
-              <div class="menu-item">
-                <span class="menu-item-name">Gin Daisy</span>
-                <span></span>
-                <p class="menu-item-notes">gin, triple sec, lemon juice, soda water, lemon peel.</p>
-              </div>
-            </div>
-          </div>
-          <div class="menu-col">
-            <h3 class="menu-col-head">Seasonal Selections</h3>
-            <div class="menu-list">
-              <div class="menu-item">
-                <span class="menu-item-name">Apple Cider Twist</span>
-                <span></span>
-                <p class="menu-item-notes">tequila, triple sec, apple cider, lime juice, cinnamon sugar rim, apple slice garnish.</p>
-              </div>
-              <div class="menu-item">
-                <span class="menu-item-name">Peary Spicy Mule <span class="na-tag">NA optional</span></span>
-                <span></span>
-                <p class="menu-item-notes">vodka, ginger beer, spiced pear simple syrup, lime juice, cinnamon stick.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="section-head">
+        <span class="eyebrow">Gallery</span>
+        <h2>A closer look at Good Measure.</h2>
+      </div>
+      <div class="brand-gallery-grid">
+        <a class="brand-gallery-photo brand-gallery-feature" href="1604.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Full mobile bar setup"><img src="1604.jpg" alt="Full mobile bar setup" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1611.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Portrait behind the bar"><img src="1611.jpg" alt="Portrait behind the bar" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1609.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Good Measure framed logo and drinks"><img src="1609.jpg" alt="Good Measure framed logo and drinks" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1618.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Behind the bar"><img src="1618.jpg" alt="Behind the bar" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1606.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Glassware on the wooden countertop"><img src="1606.jpg" alt="Glassware on the wooden countertop" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1601.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Smiling portrait at the bar"><img src="1601.jpg" alt="Smiling portrait at the bar" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1596.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Fresh citrus and cherries"><img src="1596.jpg" alt="Fresh citrus and cherries" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1594.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Close-up of glassware"><img src="1594.jpg" alt="Close-up of glassware" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1592.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Portrait with shaker"><img src="1592.jpg" alt="Portrait with shaker" loading="lazy" decoding="async"></a>
+        <a class="brand-gallery-photo" href="1582.jpg" target="_blank" rel="noopener" aria-label="View larger photo: Blackberry garnish detail"><img src="1582.jpg" alt="Blackberry garnish detail" loading="lazy" decoding="async"></a>
       </div>
     </div>
   </section>
-
   <!-- ============ PACKAGES ============ -->
   <section class="section-alt packages-editorial" id="packages">
     <div class="wrap">
@@ -386,7 +358,7 @@
       <nav class="footer-links" aria-label="Footer">
         <div class="footer-links-row footer-links-row-1">
           <a href="#services">Services</a>
-          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
           <a href="#packages">Packages</a>
         </div>
         <div class="footer-links-row footer-links-row-2">
